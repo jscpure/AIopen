@@ -1,0 +1,3 @@
+-keep class com.tom_roush.pdfbox.** { *; }
+-keep class com.google.mlkit.** { *; }
+-dontwarn com.tom_roush.pdfbox.**
